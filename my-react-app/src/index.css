@@ -1,0 +1,114 @@
+/* -------- GLOBAL THEME -------- */
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #1f2633;
+  --primary: #4c6ef5;
+  --primary-hover: #3b5bdb;
+  --danger: #fa5252;
+  --success: #37b24d;
+  --border: #d0d7e2;
+  --light-gray: #f1f3f5;
+
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+/* -------- BASICS -------- */
+body {
+  margin: 0;
+  padding: 20px;
+  background: var(--bg);
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: var(--text);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--primary);
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--primary);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+/* Danger button */
+button.danger {
+  background-color: var(--danger);
+  border-color: var(--danger);
+}
+
+button.danger:hover {
+  background-color: #e03131;
+}
+
+/* Secondary button */
+button.secondary {
+  background-color: var(--light-gray);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+button.secondary:hover {
+  background-color: #e9ecef;
+}
+
+/* -------- INPUTS -------- */
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+/* -------- CARD STYLE -------- */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* For confirmed guests */
+.confirmed {
+  border-left: 6px solid var(--success);
+}
+
+/* RSVP Badge */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-left: 8px;
+}
+
+.badge.going {
+  background-color: var(--success);
+  color: white;
+}
+
+.badge.not-going {
+  background-color: #adb5bd;
+  color: white;
+}
